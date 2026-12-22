@@ -44,6 +44,7 @@ public class EquitableAccessCollectionMappingIT extends AbstractIntegrationTestW
                                     .withName("Base Community").build();
         Collection baseCollection = CollectionBuilder.createCollection(context, baseCommunity)
                                         .withName("Base Collection")
+                                        .withSubmitterGroup(eperson)
                                         .build();
 
         // Equitable access community/collection item may be mapped to

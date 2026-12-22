@@ -44,6 +44,7 @@ public class DataCommunityCollectionMappingIT extends AbstractIntegrationTestWit
                                     .withName("Base Community").build();
         Collection baseCollection = CollectionBuilder.createCollection(context, baseCommunity)
                                         .withName("Base Collection")
+                                        .withSubmitterGroup(eperson)
                                         .build();
 
         // Data Community community/collection item may be mapped to
